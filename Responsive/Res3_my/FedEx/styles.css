@@ -1,0 +1,146 @@
+header
+{
+    width: 100%;
+}
+
+.nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #4e148c;
+}
+.logo span
+{
+    color: #ff6600;
+}
+.bons select
+{
+    display: flexbox;
+    padding: 10px 15px;
+    gap: 35px;
+    align-items: center;
+    color: #fff;
+    cursor: pointer;
+    background-color: #4e148c;
+    border: none;
+}
+body
+{
+    background-color: #4e148c;
+    background-image: url("background-img.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Courier New', monospace;
+}
+main
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    color: #000000;
+    text-align: center;
+    font-family: calibri;
+
+    
+}
+
+main h1
+{
+    font-size: 70px;
+}
+
+.cards
+{
+    display: flex;
+
+}
+.card1
+{
+    background-color: #fff;
+    padding: 20px 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold;
+    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.card2
+{
+    background-color: #fff;
+    padding: 20px 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 20px;
+}
+.card3
+{
+    background-color: #fff;
+    padding: 20px 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold;
+    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.card1:hover, .card2:hover, .card3:hover
+{
+    background-color: #4e148c;
+    color: #fff;
+    cursor: pointer;
+    width: 150px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 160px;
+}
+
+.search
+{
+    margin-top: 30px;
+}   
+.search input
+{
+    padding: 10px;
+    width: 300px;
+    border: none;
+}
+.search button
+{
+    padding: 10px 20px;
+    background-color: #ff6600;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.search a
+{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+section
+{
+    margin-top: 20px;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-size: 20px;
+}
